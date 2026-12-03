@@ -51,7 +51,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
 
 // Add your Cal.com booking URL here after creating your free account.
 // Example: const CALCOM_URL = 'https://cal.com/your-handle/intro-call';
-const CALCOM_URL = '';
+const CALCOM_URL = 'https://cal.com/s-tripathi-mrqjot/15min';
 if (CALCOM_URL) {
   const bookingLink = document.querySelector('#booking-link');
   bookingLink.href = CALCOM_URL;
